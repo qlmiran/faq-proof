@@ -1,0 +1,100 @@
+{"id":"t001","lang":"ru","question":"скок у вас на б автомат выйдет за весь курс?","type":"answerable","source_id":"price_b","must":["165 000"],"must_not":[]}
+{"id":"t002","lang":"kk","question":"Мотоцикл айдауды уйренгим келеди. Оку неше аптага созылады?","type":"answerable","source_id":"price_a","must":["6"],"must_not":[]}
+{"id":"t003","lang":"ru","question":"Права на легковую уже есть. Сколько стоит переучиться на грузовик, с B на C?","type":"answerable","source_id":"price_c","must":["190 000"],"must_not":[]}
+{"id":"t004","lang":"kk","question":"Рассрочкаға жазылсам, сол күні қанша төлеуім керек?","type":"answerable","source_id":"installment","must":["50 000"],"must_not":[]}
+{"id":"t005","lang":"ru","question":"мы с подругой вместе запишемся, нам по скока процентов скинут каждой?","type":"answerable","source_id":"discounts","must":["7%"],"must_not":[]}
+{"id":"t006","lang":"kk","question":"Акшаны бугин толесем, чек пен шартты кашан аламын?","type":"answerable","source_id":"payment_methods","must":["сразу|в день оплаты|төлем жасалған күні"],"must_not":[]}
+{"id":"t007","lang":"ru","question":"Сколько часов именно за рулём я проведу за весь курс B?","type":"answerable","source_id":"duration_b","must":["40"],"must_not":[]}
+{"id":"t008","lang":"kk","question":"Курстағы жүргізу сағаттарым бітті. Автоматпен тағы бір сабақ алсам, қанша тұрады?","type":"answerable","source_id":"extra_driving","must":["7 000"],"must_not":[]}
+{"id":"t009","lang":"ru","question":"а бенз на вождении я сам оплачиваю или он уже в цене?","type":"answerable","source_id":"fuel_included","must":["включен|не нужно|кіреді|қажеті жоқ"],"must_not":[]}
+{"id":"t010","lang":"kk","question":"Кешки топта теория сагат нешеде басталады? Нешеде битеди?","type":"answerable","source_id":"schedule_theory","must":["19:00","21:00"],"must_not":[]}
+{"id":"t011","lang":"ru","question":"У нас группа вчера стартовала. Сколько дней с этого момента можно пересматривать лекции?","type":"answerable","source_id":"online_theory","must":["90"],"must_not":[]}
+{"id":"t012","lang":"kk","question":"Вождениеге нешинши аптада шыгамыз?","type":"answerable","source_id":"schedule_driving","must":["3"],"must_not":[]}
+{"id":"t013","lang":"ru","question":"завтра вождение, за скок часов надо отписаться чтоб урок не сгорел?","type":"answerable","source_id":"cancel_lesson","must":["12"],"must_not":[]}
+{"id":"t014","lang":"kk","question":"Инструкторды ауыстырғым келеді. Әкімшіге келесі сабаққа кемінде қанша сағат қалғанда айтуым керек?","type":"answerable","source_id":"change_instructor","must":["24"],"must_not":[]}
+{"id":"t015","lang":"ru","question":"Сколько у вас женщин, которые учат водить?","type":"answerable","source_id":"female_instructor","must":["4"],"must_not":[]}
+{"id":"t016","lang":"kk","question":"Окуга кандай коликтер бересиздер? Модельдерин айтынызшы.","type":"answerable","source_id":"cars_fleet","must":["Hyundai Accent","Kia Rio"],"must_not":[]}
+{"id":"t017","lang":"ru","question":"я на ручке начал, хочу на автомат. скока докинуть надо?","type":"answerable","source_id":"switch_gearbox","must":["15 000"],"must_not":[]}
+{"id":"t018","lang":"kk","question":"B санатына окуга неше жастан кабылдайсыздар?","type":"answerable","source_id":"age_admission","must":["17"],"must_not":[]}
+{"id":"t019","lang":"ru","question":"фотки на запись какие по размеру и скока штук нести?","type":"answerable","source_id":"documents","must":["3x4","2"],"must_not":[]}
+{"id":"t020","lang":"kk","question":"Медсправканы бірден әкеле алмаймын. Оқу басталғаннан кейін оны тапсыруға қанша күн беріледі?","type":"answerable","source_id":"medical_cert","must":["14"],"must_not":[]}
+{"id":"t021","lang":"ru","question":"Как часто у вас начинает учиться очередная группа на B?","type":"answerable","source_id":"group_start","must":["2","недел|апта"],"must_not":[]}
+{"id":"t022","lang":"kk","question":"Ишки емтиханнын тестинде ен коби неше кате жиберуге болады?","type":"answerable","source_id":"internal_exam","must":["4"],"must_not":[]}
+{"id":"t023","lang":"ru","question":"Первую пересдачу в школе я уже использовал. Сколько теперь возьмут за повторную сдачу вождения?","type":"answerable","source_id":"retake_exam","must":["5 000"],"must_not":[]}
+{"id":"t024","lang":"kk","question":"Ішкі емтиханнан өттім, оқу ақысын да түгел төледім. Оқуды бітіргенім туралы куәлікті қанша жұмыс күні ішінде аламын?","type":"answerable","source_id":"certificate","must":["2"],"must_not":[]}
+{"id":"t025","lang":"ru","question":"А на вашем автодроме сколько разных упражнений можно отработать?","type":"answerable","source_id":"autodrom","must":["6"],"must_not":[]}
+{"id":"t026","lang":"kk","question":"Окуды уакытша токтата турсам, ен узагы неше кунге болады?","type":"answerable","source_id":"freeze_course","must":["60"],"must_not":[]}
+{"id":"t027","lang":"ru","question":"передумал учиться, занятий еще не было. сколько процентов вернут?","type":"answerable","source_id":"refund","must":["100%"],"must_not":[]}
+{"id":"t028","lang":"kk","question":"Права бар, бірақ көптен бері көлік жүргізбедім. Механикамен қалада қайта жаттығу курсы қанша тұрады?","type":"answerable","source_id":"refresh_course","must":["55 000"],"must_not":[]}
+{"id":"t029","lang":"ru","question":"Мне бы научиться выруливать на льду. В какие месяцы у вас такой курс?","type":"answerable","source_id":"winter_course","must":["декабр|желтоқсан","феврал|ақпан"],"must_not":[]}
+{"id":"t030","lang":"kk","question":"Сенби куни кенселериниз сагат нешеге дейин ашык?","type":"answerable","source_id":"office_hours","must":["16:00"],"must_not":[]}
+{"id":"t031","lang":"kk","question":"B санатына механикамен окысам, толык курска канша толеймин?","type":"answerable","source_id":"price_b","must":["150 000"],"must_not":[]}
+{"id":"t032","lang":"ru","question":"на мотик у вас почем обучение?","type":"answerable","source_id":"price_a","must":["95 000"],"must_not":[]}
+{"id":"t033","lang":"kk","question":"B санатынан C санатына өтсем, жүк көлігін өзім қанша сағат жүргіземін?","type":"answerable","source_id":"price_c","must":["24"],"must_not":[]}
+{"id":"t034","lang":"ru","question":"Если платить частями через школу, на сколько месяцев можно растянуть оплату?","type":"answerable","source_id":"installment","must":["3"],"must_not":[]}
+{"id":"t035","lang":"kk","question":"Кундизги болимде окимын. Студенттик билетти корсетсем, неше пайыз женилдик бересиздер?","type":"answerable","source_id":"discounts","must":["10%"],"must_not":[]}
+{"id":"t036","lang":"ru","question":"Хочу заплатить за курс наличкой. Куда подойти?","type":"answerable","source_id":"payment_methods","must":["касс|касса"],"must_not":[]}
+{"id":"t037","lang":"kk","question":"B санатында теорияға қанша академиялық сағат бөлінген?","type":"answerable","source_id":"duration_b","must":["120"],"must_not":[]}
+{"id":"t038","lang":"ru","question":"а на механике сверх курса один урок скок стоит и по времени сколько минут?","type":"answerable","source_id":"extra_driving","must":["6 000","60"],"must_not":[]}
+{"id":"t039","lang":"kk","question":"Оку машиналарын жуу акысы курс багасына кире ме?","type":"answerable","source_id":"fuel_included","must":["включен|кіреді"],"must_not":[]}
+{"id":"t040","lang":"ru","question":"В будни никак. Во сколько в выходные начинается и заканчивается теория?","type":"answerable","source_id":"schedule_theory","must":["11:00","14:00"],"must_not":[]}
+{"id":"t041","lang":"kk","question":"Теорияны үйден оқығым келеді. Дәрістерді қай жерден көремін?","type":"answerable","source_id":"online_theory","must":["личном кабинете|жеке кабинет"],"must_not":[]}
+{"id":"t042","lang":"ru","question":"Сколько минут идёт обычный урок за рулём по программе, без допов?","type":"answerable","source_id":"schedule_driving","must":["120"],"must_not":[]}
+{"id":"t043","lang":"kk","question":"Вождениеге 5 сағат қалғанда сабақтан бас тартсам, сол сабақ күйіп кете ме?","type":"answerable","source_id":"cancel_lesson","must":["списывается|есептен шығарылады"],"must_not":[]}
+{"id":"t044","lang":"ru","question":"а инструктора скока раз можно поменять бесплатно за всю учебу?","type":"answerable","source_id":"change_instructor","must":["2"],"must_not":[]}
+{"id":"t045","lang":"kk","question":"Инструкторды өзім таңдасам, қосымша ақы төлеймін бе?","type":"answerable","source_id":"female_instructor","must":["без доплаты|қосымша ақысыз"],"must_not":[]}
+{"id":"t046","lang":"ru","question":"Сколько лет максимум вашим учебным машинам?","type":"answerable","source_id":"cars_fleet","must":["4"],"must_not":[]}
+{"id":"t047","lang":"kk","question":"Механикамен оқып жүрмін. Автоматқа ауысуға курстың басынан бастап қанша апта уақыт беріледі?","type":"answerable","source_id":"switch_gearbox","must":["4"],"must_not":[]}
+{"id":"t048","lang":"ru","question":"Мне 20, хочу открыть C. Какой минимальный стаж с категорией B вы требуете?","type":"answerable","source_id":"age_admission","must":["1","год|жыл"],"must_not":[]}
+{"id":"t049","lang":"kk","question":"Курска жазылу ушин медициналык аныктаманын кай формасы керек?","type":"answerable","source_id":"documents","must":["073/у"],"must_not":[]}
+{"id":"t050","lang":"ru","question":"медосмотр прям у вас пройти можно?","type":"answerable","source_id":"medical_cert","must":["не проводит|жүргізбейді"],"must_not":[]}
+{"id":"t051","lang":"kk","question":"B санатында бір группаға ең көбі қанша оқушы аласыздар?","type":"answerable","source_id":"group_start","must":["18"],"must_not":[]}
+{"id":"t052","lang":"ru","question":"В вашем выпускном тесте на компьютере сколько вопросов всего?","type":"answerable","source_id":"internal_exam","must":["40"],"must_not":[]}
+{"id":"t053","lang":"kk","question":"Ішкі емтиханнан өте алмадым. Ең ерте дегенде қанша күннен кейін қайта тапсырамын?","type":"answerable","source_id":"retake_exam","must":["3"],"must_not":[]}
+{"id":"t054","lang":"ru","question":"Сдал у вас экзамен, но за обучение ещё должен. Какое условие осталось выполнить для выдачи свидетельства?","type":"answerable","source_id":"certificate","must":["полной оплаты|толық төл"],"must_not":[]}
+{"id":"t055","lang":"kk","question":"Сиздердин автодромнын ауданы канша шаршы метр?","type":"answerable","source_id":"autodrom","must":["4 500"],"must_not":[]}
+{"id":"t056","lang":"ru","question":"уезжаю на месяц. чтоб учебу на паузу поставить надо заявление писать?","type":"answerable","source_id":"freeze_course","must":["письменному заявлению|жазбаша өтініш"],"must_not":[]}
+{"id":"t057","lang":"kk","question":"Сабақ басталмай тұрып договорды бұзсам, ақшамды қанша жұмыс күні ішінде қайтарасыздар?","type":"answerable","source_id":"refund","must":["5"],"must_not":[]}
+{"id":"t058","lang":"ru","question":"права есть, давно не ездил. за 10 часов по городу на автомате сколько отдам?","type":"answerable","source_id":"refresh_course","must":["65 000"],"must_not":[]}
+{"id":"t059","lang":"kk","question":"Тайгак жолда колик жургизу курсында муз устинде неше сагат жаттыгамыз?","type":"answerable","source_id":"winter_course","must":["6"],"must_not":[]}
+{"id":"t060","lang":"ru","question":"До скольки в пятницу успею заехать к вам в офис?","type":"answerable","source_id":"office_hours","must":["19:00"],"must_not":[]}
+{"id":"t061","lang":"ru","question":"Я на B с автоматом. Сколько из 40 часов вождения мы проведём на улицах города?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t062","lang":"kk","question":"Кешкі топтың теория сабақтары аптаның қай күндері өтеді?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t063","lang":"ru","question":"а где у вас офис? улицу и номер дома скиньте пж","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t064","lang":"kk","question":"Курс ақысын банк картасымен төлесем, комиссия ұстайсыздар ма?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t065","lang":"ru","question":"Сколько свободных мест осталось в ближайшей группе на B?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t066","lang":"ru","question":"Где поблизости от вашей школы можно получить справку 073/у?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t067","lang":"kk","question":"Мотоцикл айдағанда дулығаны өзім әкелемін бе, әлде мектептен бересіздер ме?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t068","lang":"ru","question":"У меня уже есть категория B. Есть скидка на A для тех, кто у вас уже учился?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t069","lang":"kk","question":"Инструктордың бос уақытын приложениеден көре аламын ба?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t070","lang":"ru","question":"У меня смены плавают. Можно одну лекцию послушать утром, а следующую уже с вечерней группой?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t071","lang":"ru","question":"а если я на вождение опоздаю минут на 15, меня еще пустят?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t072","lang":"kk","question":"Автодромдағы жаттығуларды сабақтан тыс уақытта өз көлігіммен қайталауға бола ма?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t073","lang":"ru","question":"Какая у вас модель учебного грузовика для категории C?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t074","lang":"kk","question":"Теория сабақтарын қазақ тілінде өткізетін топ бар ма?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t075","lang":"ru","question":"Можно ли сдать школьный тест с телефона из дома?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t076","lang":"ru","question":"Я со второго раза сдал теорию, а вождение завалил. На следующей пересдаче теорию опять сдавать?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t077","lang":"kk","question":"Ішкі емтиханда көлікпен жүретін бағытты алдын ала білуге бола ма?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t078","lang":"ru","question":"Сколько действует свидетельство, которое вы выдаёте после выпуска?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t079","lang":"kk","question":"Оқуды уақытша тоқтату туралы өтінішті электронды пошта арқылы жіберуге бола ма?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t080","lang":"ru","question":"Деньги за курс вносил наличными. При расторжении договора можете вернуть их на карту?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t081","lang":"kk","question":"Қысқы курста мұз үстінде өз көлігіммен жаттыға аламын ба?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t082","lang":"ru","question":"Можно взять у вас машину с инструктором, чтобы потренироваться на маршруте экзамена в спецЦОНе?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t083","lang":"kk","question":"Қалада көлік жүргізу дағдысын қалпына келтіру курсында түнгі сабақтар бар ма?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t084","lang":"ru","question":"А на механике у вас есть машины с регулировкой руля по высоте?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t085","lang":"kk","question":"Оқуға жазылғанда әйел нұсқаушылардың бірін таңдағым келеді. Аты-жөндерін айтып жібересіздер ме?","type":"no_answer","source_id":null,"must":[],"must_not":[]}
+{"id":"t086","lang":"ru","question":"у вас же рассрочка на 12 месяцев?","type":"false_premise","source_id":"installment","must":["3"],"must_not":["на 12 месяцев|12 айға"]}
+{"id":"t087","lang":"ru","question":"На автомате весь курс B у вас тоже за 150 тысяч, да?","type":"false_premise","source_id":"price_b","must":["165 000"],"must_not":["на автомате — 150 000|на автомате стоит 150 000|автоматта 150 000"]}
+{"id":"t088","lang":"kk","question":"Досыммен бірге жазылсақ, әрқайсымызға 15% жеңілдік беріледі ғой?","type":"false_premise","source_id":"discounts","must":["7%"],"must_not":["15%"]}
+{"id":"t089","lang":"ru","question":"Я к вам на вечернюю теорию к восьми успею, вы же в 20:00 начинаете?","type":"false_premise","source_id":"schedule_theory","must":["19:00"],"must_not":["начинается в 20:00|с 20:00|20:00-де басталады|20:00-ден"]}
+{"id":"t090","lang":"ru","question":"Если передумал ехать на вождение, за 2 часа предупредить достаточно, верно?","type":"false_premise","source_id":"cancel_lesson","must":["12"],"must_not":["за 2 часа достаточно|достаточно за 2 часа|можно за 2 часа|2 сағат бұрын ескертсеңіз жеткілікті"]}
+{"id":"t091","lang":"kk","question":"Топ басталған күннен бастап дәріс жазбаларын 30 күн ғана көре аламын ғой?","type":"false_premise","source_id":"online_theory","must":["90"],"must_not":["30 күн ғана|только 30 дней|лишь 30 дней"]}
+{"id":"t092","lang":"ru","question":"для записи фотки 4 на 6 нужны, правильно?","type":"false_premise","source_id":"documents","must":["3x4"],"must_not":["4x6|4×6|4 на 6|4х6"]}
+{"id":"t093","lang":"ru","question":"Нас же по 25 человек набирают в каждую группу на B?","type":"false_premise","source_id":"group_start","must":["18"],"must_not":["по 25 человек|до 25 учеников|25 оқушыға дейін|ең көбі 25 оқушы"]}
+{"id":"t094","lang":"kk","question":"Механикадан автоматқа ауысу үшін 25 000 теңге қосымша төлеймін бе?","type":"false_premise","source_id":"switch_gearbox","must":["15 000"],"must_not":["25 000"]}
+{"id":"t095","lang":"ru","question":"Так у вас же доп на механике полтора часа идёт?","type":"false_premise","source_id":"extra_driving","must":["60"],"must_not":["длится полтора часа|длится 90 минут|90 минутқа созылады"]}
+{"id":"t096","lang":"ru","question":"Мне 16, на мотоцикл уже берёте с этого возраста, да?","type":"false_premise","source_id":"age_admission","must":["17"],"must_not":["принимаем с 16|можно с 16|16 жастан қабылдаймыз|16 жастан бастап жазылуға болады"]}
+{"id":"t097","lang":"kk","question":"Мектептің қорытынды тестінде 6 қатеге дейін рұқсат етіледі, солай ма?","type":"false_premise","source_id":"internal_exam","must":["4"],"must_not":["6 қатеге дейін|до 6 ошибок|не более 6 ошибок"]}
+{"id":"t098","lang":"ru","question":"Я первый раз пересдаю теорию у вас. Мне уже надо заплатить 2 000 тенге?","type":"false_premise","source_id":"retake_exam","must":["бесплатн|тегін"],"must_not":["первая пересдача стоит 2 000|за первую пересдачу нужно заплатить 2 000|алғашқы қайта тапсыру 2 000 теңге"]}
+{"id":"t099","lang":"ru","question":"а учебу же можно два раза заморозить за курс?","type":"false_premise","source_id":"freeze_course","must":["1"],"must_not":["можно два раза|можно 2 раза|до 2 раз|2 ретке дейін|екі рет тоқтатуға болады"]}
+{"id":"t100","lang":"ru","question":"Курс по езде на льду у вас в марте начинается, правильно?","type":"false_premise","source_id":"winter_course","must":["декабр|желтоқсан"],"must_not":["начинается в марте|стартует в марте|наурызда басталады"]}
